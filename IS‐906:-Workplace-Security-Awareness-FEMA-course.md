@@ -7,8 +7,10 @@
 
 **Access and Security Control Threats**
 * The first threat to the workplace is unauthorized access to sensitive areas or information by persons, equipment, or materials. It is important to secure access points by:
-* Limiting the number of access points.Using appropriate locks (e.g., padlock, keyed cylinder, or electronic entry control system).
-* Controlling doors and other entrances.Restricting access to key assets, roofs, and heating, ventilation, and air conditioning (HVAC) systems.
+* Limiting the number of access points.
+* Using appropriate locks (e.g., padlock, keyed cylinder, or electronic entry control system).
+* Controlling doors and other entrances.
+* Restricting access to key assets, roofs, and heating, ventilation, and air conditioning (HVAC) systems.
 * Using access identification systems such as employee badges, card readers, keypads, and biometric identification.
 * Posting signs at access points and restricted access areas.
 
