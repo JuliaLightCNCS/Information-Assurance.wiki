@@ -13,3 +13,17 @@
 * Conformity Bias: Occurs when a positive or negative evaluation is made of someone based on their body language, personal appearance, or style of dress
 
 **Risk Management Framework**
+* "The Risk Management Framework (RMF) provides a process that integrates security, privacy, and cyber supply chain risk management activities into the system development life cycle. The risk-based approach to control selection and specification considers effectiveness, efficiency, and constraints due to applicable laws, directives, Executive Orders, policies, standards, or regulations." - https://csrc.nist.gov/projects/risk-management/about-rmf
+* The seven steps of the framework are:
+* * Prepare: establishing a context and priorities for managing security and privacy risk at organizational and system levels.
+* * Categorize the information system and the information processed, stored, and transmitted by that system based on an impact analysis.
+* * Select an initial set of baseline security controls for the information system
+* * Implement the security controls identified in step 3
+* * Assess: a third party assesses the controls and verifies that the controls are properly applied to the system.
+* * Authorize: the information system is granted or denied an Authorization to Operate (ATO).
+* * Monitor the security controls in the information system continuously.
+
+**Helpful Links**
+* https://docs.google.com/presentation/d/11CHByFXza-x50Y2XHmFsR_VJP-1KX5XHWudmY1AObJM/edit#slide=id.g292ca7a7ac6_0_0
+* https://csrc.nist.gov/projects/risk-management/about-rmf
+* https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf - page 126
